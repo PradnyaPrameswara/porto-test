@@ -27,7 +27,7 @@ const canonical = indexable && Astro.site
     <meta name="description" content={description} />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" type="image/svg+xml" href={sitePath("/favicon.svg")} />
-    <meta name="robots" content={indexable ? "index, follow" : "noindex, nofollow"} />
+    <meta name="robots" content={indexable ? "noindex, follow" : "noindex, nofollow"} />
     {canonical && <link rel="canonical" href={canonical} />}
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
